@@ -2,4 +2,4 @@ FanScape is website that showcases one's Instagram follower collection of Geo-Ta
 
 More information on Googles "The WebGL Globe" can be found at [chromeexperiments.com/globe](http://www.chromeexperiments.com/globe)
 
-<img src="http://1-ps.googleusercontent.com/x/s.chromexperiments-hrd.appspot.com/www.chromeexperiments.com/img/xglobe.jpg" width="100%">
+<img src="http://1-ps.googleusercontent.com/x/s.chromexperiments-hrd.appspot.com/www.chromeexperiments.com/img/xglobe.jpg.pagespeed.ic.M4LZS_IWpv.webp" width="100%">
