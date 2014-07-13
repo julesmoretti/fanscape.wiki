@@ -1,4 +1,3 @@
-#DNS Address Redirection
 ##Finding your DNS addresses
 Log into **digitalocean.com** and click on your droplet. And then from the left menu **DNS**. At the top of the page click on **add domain**.
 
