@@ -1,5 +1,7 @@
  - [Finding your DNS addresses](#finding-your-dns-addresses)
  - [Applying your DNS to your domain](#applying-your-dns-to-your-domain)
+
+---
 ##Finding your DNS addresses
 Log into **digitalocean.com** and click on your droplet. And then from the left menu **DNS**. At the top of the page click on **add domain**.
 
