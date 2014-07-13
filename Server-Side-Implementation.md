@@ -8,6 +8,7 @@
  - [HTTP server addressing](#http-server-addressing)
  - [Getting Node.JS to keep on going](#getting-nodejs-to-keep-on-going)
 
+---
 Using Digital Ocean as your physical server host, you can set up to run simultaneously to run your express server, databases and multiple websites all in one droplet!
 
 Sign up online through [digitalocean.com][digitalocean]
