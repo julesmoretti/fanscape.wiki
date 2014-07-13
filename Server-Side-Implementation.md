@@ -251,15 +251,27 @@ nvm use 0.11.13
 ```
 And you can always check the version currently used by using `node -v` or if you need to list the various nodes run `nvm ls`
 
-Then when you have the latest version of NodeJS, lets install forever to keep NodeJS going if it crashes or gets updated by restarting the server. To do so use the following command to install it:
+Then when you have the latest version of NodeJS, lets install PM2 to keep NodeJS going if it crashes or gets updated by restarting the server. To do so use the following command to install it:
 
 ```
-sudo npm install -g forever
+npm install -g pm2
 ```
 Once installed navigate to the server directory in our case `/var/www/fanscape.io` and run:
 ```
-forever -w server.js
+pm2 start server.js --watch -i max
 ```
-This should start your server and keep it going. To be able to see Logs lets look into `forever-monitor`.
+This should start your server and keep it going while watching for changes from GitHub.
+
+There are a few things you can do at this point to monitor what is going on such as:
+```
+pm2 list
+```
+Or to see it live use:
+```
+$ pm2 monit
+```
+More information can be found at:
+http://devo.ps/blog/goodbye-node-forever-hello-pm2/
+https://github.com/Unitech/pm2#a9
 
 ---
