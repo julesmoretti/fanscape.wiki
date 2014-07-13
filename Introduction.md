@@ -1,2 +1,5 @@
-<img src="https://m1.behance.net/rendition/modules/119960595/hd/e6fffbaa77f46ab67a5ce8701a8dac29.png" width=100% alt="dust mite">
-FanScape showcases one's follower collection of Geo-Tagged photos on a map by popularity.
+FanScape is website that showcases one's Instagram follower collection of Geo-Tagged photos over a WebGl map, calculating along the way the height of the peaks by the local reference popularity.
+
+More information on Googles "The WebGL Globe" can be found at [chromeexperiments.com/globe](http://www.chromeexperiments.com/globe)
+
+<img src="http://1-ps.googleusercontent.com/x/s.chromexperiments-hrd.appspot.com/www.chromeexperiments.com/img/xglobe.jpg" width="100%">
