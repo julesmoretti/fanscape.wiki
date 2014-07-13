@@ -273,6 +273,6 @@ $ pm2 monit
 And you should be good to go!
 
 
-[^PM2_Intro]: [Goodbye node for ever hello PM2](http://devo.ps/blog/goodbye-node-forever-hello-pm2/) is somesort of description here.
+  [^PM2_Intro]: [Goodbye node for ever hello PM2](http://devo.ps/blog/goodbye-node-forever-hello-pm2/) is somesort of description here.
 
-[^PM2]: [PM2](https://github.com/Unitech/pm2#a9) is something else
+  [^PM2]: [PM2](https://github.com/Unitech/pm2#a9) is something else
