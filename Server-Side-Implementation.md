@@ -251,7 +251,7 @@ nvm use 0.11.13
 ```
 And you can always check the version currently used by using `node -v` or if you need to list the various nodes run `nvm ls`
 
-Then when you have the latest version of NodeJS, lets install PM2 to keep NodeJS going if it crashes or gets updated by restarting the server. To do so use the following command to install it:
+Then when you have the latest version of NodeJS, lets install PM2[^PM2] to keep NodeJS going if it crashes or gets updated by restarting the server[^PM2_Intro]. To do so use the following command to install it:
 
 ```
 npm install -g pm2
@@ -270,8 +270,9 @@ Or to see it live use:
 ```
 $ pm2 monit
 ```
-More information can be found at:
-http://devo.ps/blog/goodbye-node-forever-hello-pm2/
-https://github.com/Unitech/pm2#a9
+And you should be good to go!
 
----
+
+[^PM2_Intro]: [Goodbye node for ever hello PM2](http://devo.ps/blog/goodbye-node-forever-hello-pm2/) is somesort of description here.
+
+[^PM2]: [PM2](https://github.com/Unitech/pm2#a9) is something else
