@@ -17,6 +17,7 @@ Some advantages to using Digital Ocean Server's:
 - SSD drives for fast read and write
 - Multiple locations around the world
 - Clean UI
+
 ##Log in and changing password
 To log into your droplet simply run in terminal `ssh root@123.456.000` and punch in the password that they emailed you. Then to change your password run while in ssh `passwd` and punch in a new password. 
 
