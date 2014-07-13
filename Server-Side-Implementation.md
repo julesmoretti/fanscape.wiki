@@ -1,5 +1,14 @@
-#**(SERVER)** - Digital Ocean Droplet
-Digital Ocean is your phisical server host, that you can set up to run simultaneously to run your express server, databases and multiple websites all in one droplet!
+ - [Log in and changing password](#log-in-and-changing-password)
+ - [Setting up server side gitHub workflow](#setting-up-server-side-github-workflow)
+ - [Creating a repo directory on the server](#creating-a-repo-directory-on-the-server)
+ - [Creating a hook to automatically deploy from server to server www directory](#creating-a-hook-to-automatically-deploy-from-server-to-server-www-directory)
+ - [Local machine set up to push to the server](#local-machine-set-up-to-push-to-the-server)
+ - [Server side dependency installation](#server-side-dependency-installation)
+ - [Server side environment variables](#server-side-environment-variables)
+ - [HTTP server addressing](#http-server-addressing)
+ - [Getting Node.JS to keep on going](#getting-node.js-to-keep-on-going)
+
+Using Digital Ocean as your physical server host, you can set up to run simultaneously to run your express server, databases and multiple websites all in one droplet!
 
 Sign up online through [digitalocean.com][digitalocean]
 
