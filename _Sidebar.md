@@ -2,7 +2,7 @@
 
 ---
 ###User's manual###
- - [Introduction](Introduction) - Introduction to FanScape.
+ - [Introduction](Introduction) - FanScape in a nutshell.
  - [Features](Features) - Brief list of supported features.
  - [Dependencies](Dependencies) - Information about third-party libraries and ways to get those.
  - [Local Install](Local Install) - Workflow to clone repo and get it up and running from your computer
