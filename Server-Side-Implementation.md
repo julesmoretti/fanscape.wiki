@@ -251,7 +251,7 @@ nvm use 0.11.13
 ```
 And you can always check the version currently used by using `node -v` or if you need to list the various nodes run `nvm ls`
 
-Then when you have the latest version of NodeJS, lets install [PM2](https://github.com/Unitech/pm2#a9 "Process Manager 2 - Official Website") to keep NodeJS going if it crashes or gets updated by restarting the server (Nice tutorial can be found [Goodbye node forever, hello PM2!](http://devo.ps/blog/goodbye-node-forever-hello-pm2/)). To do so use the following command to install it:
+Then when you have the latest version of NodeJS, lets install [PM2](https://github.com/Unitech/pm2#a9 "Process Manager 2 - Official Website") to keep NodeJS going if it crashes or gets updated by restarting the server (Nice tutorial can be found [here](http://devo.ps/blog/goodbye-node-forever-hello-pm2/ "Goodbye node forever, hello PM2!")). To do so use the following command to install it:
 
 ```
 npm install -g pm2
