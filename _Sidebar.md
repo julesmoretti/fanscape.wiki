@@ -1,4 +1,4 @@
-##FanScape wiki pages##
+###FanScape wiki pages###
 
 ---
 ##User's manual##
