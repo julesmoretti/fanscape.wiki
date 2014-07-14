@@ -11,7 +11,7 @@
 ---
 Using Digital Ocean as your physical server host, you can set up to run simultaneously to run your express server, databases and multiple websites all in one droplet!
 
-Sign up online through [digitalocean.com]
+Sign up online through [digitalocean.com](http://www.digitalocean.com "Digital Ocean")
 
 Some advantages to using Digital Ocean Server's:
 
