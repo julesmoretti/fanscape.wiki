@@ -61,7 +61,7 @@ your nor editing the file **post-receive**
 #!/bin/sh
 git --work-tree=/var/www/fanscape.io --git-dir=/var/repo/fanscape.git checkout -f
 ```
-Once you are done press <kbd>control</kbd><kbd>d</kbd> to save. Then the following command sets up the correct permissions.
+Once you are done press <kbd>control</kbd> + <kbd>d</kbd> to save. Then the following command sets up the correct permissions.
 ```
 chmod +x post-receive
 ```
