@@ -26,7 +26,7 @@ To log into your droplet simply run in terminal `ssh root@123.456.000` and punch
 ##Setting up server side gitHub workflow
 The following steps will allow you to push your GitHub project from your local machine straight to the server.
 
-This is a summary from: [How To Set Up Automatic Deployment with Git with a VPS][DO git deployment]
+This is a summary from: [How To Set Up Automatic Deployment with Git with a VPS](https://www.digitalocean.com/community/tutorials/how-to-set-up-automatic-deployment-with-git-with-a-vps)
 
 After setting up your droplet. Make sure to SSH into your droplet.
 
