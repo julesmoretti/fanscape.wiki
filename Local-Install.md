@@ -73,8 +73,8 @@ http://localhost:3000/auth/instagram/callback
 Go on and complete the process. And you should be at this point be given something like this:
 
 
-CLIENT INFO | ---
----|---
+CLIENT INFO | &nbsp;
+:---|---
 CLIENT ID|	55b1a787b2f00613a94897b765bbeb67
 CLIENT SECRET|	b51878bf588479ab6428aaef4be50b3e
 WEBSITE URL|	http://localhost:3000
