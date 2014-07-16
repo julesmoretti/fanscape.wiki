@@ -14,4 +14,3 @@
 ###Miscellaneous###
  - [FAQ](FAQ) - Frequently Asked Questions
  - [Screenshots](Screenshots) - Collection of screenshots demonstrating some of features
- - [Third party libraries](Third party libraries) - Detailed information about third-party libraries and tools used by FanScape
