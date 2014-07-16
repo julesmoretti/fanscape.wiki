@@ -1,5 +1,4 @@
-**Why can't I access my data on a private Instagram account?**
-
+**Why can't I access my data on a private Instagram account? **
 _Because the current code base use a pre-existing middle ware that does not have that functionality yet._
 
 **Will the private data be accessible one day?**
