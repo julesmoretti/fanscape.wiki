@@ -3,14 +3,18 @@
  - [Digital Ocean Dependencies](#digital-ocean-dependencies)
 
 ---
+
 ####Front End Dependencies:
+
  - [Adobe TypeKit](https://typekit.com)
  - [JQuery](http://jquery.com/)
  - [ThreeJS](http://threejs.org/)
  - [jQuery Knob](http://anthonyterrien.com/knob/)
  - [Firebase](https://www.firebase.com/)
  - [Underscore](http://underscorejs.org/)
+
 ####NodeJS Dependencies:
+
  - [Express](http://expressjs.com/)
  - [Favicon](https://github.com/expressjs/serve-favicon)
  - [EJS](https://www.npmjs.org/package/ejs)
@@ -20,7 +24,9 @@
  - [Instagram node](https://github.com/teleportd/instagram-node)
  - [Firebase](https://www.firebase.com/)
  - [Underscore](http://underscorejs.org/)
+
 ####Digital Ocean Dependencies:
+
  - [NPM](https://www.npmjs.org/)
  - [GIT](http://git-scm.com/book/en/Getting-Started-Installing-Git)
  - [NodeJS](http://nodejs.org/)
