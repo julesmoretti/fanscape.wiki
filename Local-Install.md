@@ -1,4 +1,3 @@
-
  - [Forking the repo](#forking-the-repo)
  - [Navigating in OSX terminal application](#navigating-in-osx-terminal-application)
  - [Cloning the repo](#cloning-the-repo)
@@ -125,11 +124,12 @@ Once you are done we need to escape the insert mode by pressing the <kbd>esc</kb
 Now you are pretty much ready to roll!!!
 Back in your terminal window, navigate back to your repo root folder. In there if you do an `ls` you should see a file called **server.js**, if so then if you run:
 ```
-node server.js
+nodemon --watch views/css/ -e scss server.js
 ```
 You should see something like:
 ```
 The magic happens on port 3000
+style.css overwritten
 ```
 If not then you are going to have to search for error messages as it could be anything.
 
