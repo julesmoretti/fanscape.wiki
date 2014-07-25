@@ -18,6 +18,7 @@
  - [Express](http://expressjs.com/)
  - [Favicon](https://github.com/expressjs/serve-favicon)
  - [EJS](https://www.npmjs.org/package/ejs)
+ - [NODE-SASS](https://github.com/sass/node-sass)
  - [Morgan](https://github.com/expressjs/morgan)
  - [BodyParser](https://github.com/expressjs/body-parser)
  - ~~[Instagram](https://www.npmjs.org/package/instagram)~~
