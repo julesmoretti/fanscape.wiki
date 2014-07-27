@@ -65,6 +65,14 @@ Once you are done press <kbd>control</kbd> + <kbd>d</kbd> to save. Then the foll
 ```
 chmod +x post-receive
 ```
+Also we will need to make a directory for the www pages so run the following:
+```
+cd /var/
+mkdir www
+mkdir fanscape.io
+```
+You should be ready for the next steps
+
 ---
 ##Local machine set up to push to the server 
 Still within your terminal while still ssh'ing to your server, type the following to get back to your terminal local access.
