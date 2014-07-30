@@ -106,7 +106,9 @@ Your server currently has a git repo that has pushed to your www folder the repo
 In order to get the dependencies to be deployed you will need to install npm by running the following command:
 ```
 apt-get install npm
+apt-get install node
 apt-get install nodejs
+apt-get install nodejs-legacy
 ```
 Once npm has been successfully installed in **/var/www/fanscape.io** folder run the following command:
 ```
