@@ -68,7 +68,7 @@ chmod +x post-receive
 Also we will need to make a directory for the www pages so run the following:
 ```
 cd /var/
-mkdir www
+mkdir www && cd www
 mkdir fanscape.io
 ```
 You should be ready for the next steps
