@@ -74,8 +74,8 @@ Go on and complete the process. And you should be at this point be given somethi
 
 CLIENT INFO | &nbsp;
 :---|---
-CLIENT ID|	55b1a787b2f00613a94897b765bbeb67
-CLIENT SECRET|	b51878bf588479ab6428aaef4be50b3e
+CLIENT ID|	5a94b765bb5b1a787b2f89700613eb67
+CLIENT SECRET|	b56aef4be18788479ab50428abf58b3e
 WEBSITE URL|	http://localhost:3000
 REDIRECT URI|	http://localhost:3000/auth/instagram/callback
 
