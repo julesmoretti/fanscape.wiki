@@ -88,7 +88,7 @@ We are going to implement 3 Environmental Variables. You will see that the `app/
 ```
 process.env.FANSCAPECLIENTSECRET
 process.env.FANSCAPECLIENTID
-process.env.FANSCAPECLIENTSECRET
+process.env.INSURIREDIRECT
 ```
 In terminal navigate to your user root folder by typing `cd ~` in there if you type `ls -a` you should be able to see a file called **.zshrc**
 
