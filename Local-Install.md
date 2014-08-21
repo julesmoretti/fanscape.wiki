@@ -74,8 +74,8 @@ Go on and complete the process. And you should be at this point be given somethi
 
 CLIENT INFO | &nbsp;
 :---|---
-CLIENT ID|	5a94b765bb5b1a787b2f89700613eb67
-CLIENT SECRET|	b56aef4be18788479ab50428abf58b3e
+CLIENT ID|	abc123efg456hij789klm...
+CLIENT SECRET|	abc123efg456hij789klm...
 WEBSITE URL|	http://localhost:3000
 REDIRECT URI|	http://localhost:3000/auth/instagram/callback
 
@@ -114,8 +114,8 @@ Using your arrow keys if you go to the bottom of the bottom of the file, you wil
 
 And type in bellow everything:
 ```
-export FANSCAPECLIENTID=55b1a787b2f00613a94897b765bbeb67
-export FANSCAPECLIENTSECRET=b51878bf588479ab6428aaef4be50b3e
+export FANSCAPECLIENTID=abc123efg456hij789klm...
+export FANSCAPECLIENTSECRET=abc123efg456hij789klm...
 export INSURIREDIRECT='http://localhost:3000/auth/instagram/callback'
 ```
 Once you are done we need to escape the insert mode by pressing the <kbd>esc</kbd> key. Now to save the file press and hold <kbd>shift</kbd> and punch in twice <kbd>z</kbd> repeatedly and you should be back out of the file and into your terminal.
