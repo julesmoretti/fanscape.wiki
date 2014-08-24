@@ -129,8 +129,11 @@ You are now editing the environment file. To edit the text press **i** key and a
 FANSCAPECLIENTID=abc123efg456hij789klm...
 FANSCAPECLIENTSECRET=abc123efg456hij789klm...
 INSURIREDIRECT='http://somecallback/auth/instagram/callback'
+LOCALIP='123.45.67.89'
 PORT=1234
 ```
+The LOCALIP being the IP address of the server (needs to be static).
+
 Once you are done press <kbd>esc</kbd> key and <kbd>shift</kbd> + <kbd>z</kbd> twice to get back out of the file.
 
 Once you have done so reinitiate the file by running:
