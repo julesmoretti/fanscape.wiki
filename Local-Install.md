@@ -89,6 +89,7 @@ We are going to implement 3 Environmental Variables. You will see that the `app/
 process.env.FANSCAPECLIENTSECRET
 process.env.FANSCAPECLIENTID
 process.env.INSURIREDIRECT
+process.env.LOCALIP
 ```
 In terminal navigate to your user root folder by typing `cd ~` in there if you type `ls -a` you should be able to see a file called **.zshrc**
 
@@ -117,6 +118,7 @@ And type in bellow everything:
 export FANSCAPECLIENTID=abc123efg456hij789klm...
 export FANSCAPECLIENTSECRET=abc123efg456hij789klm...
 export INSURIREDIRECT='http://localhost:3000/auth/instagram/callback'
+export LOCALIP='127.0.0.1'
 ```
 Once you are done we need to escape the insert mode by pressing the <kbd>esc</kbd> key. Now to save the file press and hold <kbd>shift</kbd> and punch in twice <kbd>z</kbd> repeatedly and you should be back out of the file and into your terminal.
 
