@@ -21,8 +21,8 @@
  - [NODE-SASS](https://github.com/sass/node-sass)
  - [Morgan](https://github.com/expressjs/morgan)
  - [BodyParser](https://github.com/expressjs/body-parser)
- - ~~[Instagram](https://www.npmjs.org/package/instagram)~~
- - [Instagram node](https://github.com/teleportd/instagram-node)
+ - [Crypto](https://www.npmjs.org/package/crypto)
+ - [Request](https://github.com/mikeal/request)
  - [Firebase](https://www.firebase.com/)
  - [Underscore](http://underscorejs.org/)
 
